@@ -1,6 +1,9 @@
 # Vector Mapping Systems  
 ### Governed by Hollow House Institute
+## Governance
 
+This repository is governed by **HHI_GOV_01**  
+Canonical authority: https://github.com/hollowhouseinstitute/HHI_GOV_01
 Canonical vector mapping standards for relational, somatic, and symbolic pattern analysis.
 
 This repository defines **non-software analytical systems** for mapping, describing, and reviewing relational and interactional patterns in human-generated material and human–AI systems.

@@ -120,3 +120,12 @@ Licensing: https://hollowhouseinstitute.com/licensing
 
 Contact: data@hollowhouseinstitute.com
 
+
+
+## Authority
+
+Canonical Definitions:
+https://github.com/hhidatasettechs-oss/Hollow_House_Standards_Library
+
+Governance Standard:
+https://github.com/hhidatasettechs-oss/HHI_GOV_01

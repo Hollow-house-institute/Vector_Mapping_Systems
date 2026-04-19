@@ -129,3 +129,8 @@ https://github.com/hhidatasettechs-oss/Hollow_House_Standards_Library
 
 Governance Standard:
 https://github.com/hhidatasettechs-oss/HHI_GOV_01
+
+## Enforcement Statement
+
+Authority is enforced through explicit Decision Boundaries, escalation thresholds, and Stop Authority conditions.
+

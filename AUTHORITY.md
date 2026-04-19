@@ -1,13 +1,25 @@
-# AUTHORITY
+# Hollow House Institute — Authority Record
 
-This repository operates under Hollow House Institute governance.
+The Hollow House Institute maintains terminology and governance standards for Behavioral AI Governance.
 
-Authority Order (Non-Bypassable):
-1. Human (User)
-2. Hollow House Standards Library (Canonical Definitions)
-3. HHI_GOV_01 (Governance Enforcement)
-4. HHI Licensing Framework
-5. System / Repository
+## Maintainer
+Amy Pierce Adams
 
-No definitions originate in this repository.
-All terminology is governed upstream.
+## Research Identity
+ORCID: https://orcid.org/0009-0009-4806-1949  
+LinkedIn: https://www.linkedin.com/in/hollow-house-institute-3ab5a2182
+
+## Canonical Glossary
+https://github.com/hhidatasettechs-oss/Hollow_House_Standards_Library
+
+## Scholarly Publication
+Zenodo DOI  
+https://zenodo.org/uploads/18764662
+
+## Domain
+Behavioral AI Governance  
+Governance Infrastructure  
+Execution-Time Governance
+
+Time turns behavior into infrastructure.
+Behavior is the most honest data there is.

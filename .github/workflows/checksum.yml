@@ -9,5 +9,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify checksums
         run: |
-          find . -type f \n            ! -path "./.git/*" \n            ! -name "CHECKSUMS.sha256" \n            -print0 | sort -z | xargs -0 sha256sum > CHECKSUMS.tmp
+          find . -type f \
+            ! -path "./.git/*" \
+            ! -name "CHECKSUMS.sha256" \
+            ! -name "CHECKSUMS.tmp" \
+            -print0 | sort -z | xargs -0 sha256sum > CHECKSUMS.tmp
           diff CHECKSUMS.sha256 CHECKSUMS.tmp
